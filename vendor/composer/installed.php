@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/smooth-scrolling',
-        'pretty_version' => '1.0.2',
-        'version' => '1.0.2.0',
+        'pretty_version' => '1.0.3',
+        'version' => '1.0.3.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -11,17 +11,17 @@
     ),
     'versions' => array(
         'arts/elementor-stubs' => array(
-            'pretty_version' => 'v4.2.1',
-            'version' => '4.2.1.0',
-            'reference' => '4d4860e49b7827940bc2ae308645dc21ff48c2e8',
+            'pretty_version' => 'v4.2.4',
+            'version' => '4.2.4.0',
+            'reference' => '4345323b7429014d1cd595178d52107bca16696e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../arts/elementor-stubs',
             'aliases' => array(),
             'dev_requirement' => true,
         ),
         'arts/smooth-scrolling' => array(
-            'pretty_version' => '1.0.2',
-            'version' => '1.0.2.0',
+            'pretty_version' => '1.0.3',
+            'version' => '1.0.3.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
@@ -128,9 +128,9 @@
             'dev_requirement' => true,
         ),
         'phpstan/phpstan' => array(
-            'pretty_version' => '2.2.14',
-            'version' => '2.2.14.0',
-            'reference' => '9c672e7a8e791dfc3d30e55f683e73fc0b63a3ac',
+            'pretty_version' => '2.2.16',
+            'version' => '2.2.16.0',
+            'reference' => '46a6d9060e5a7763adfcc21ebcb8b504ebdbcb92',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpstan/phpstan',
             'aliases' => array(),
