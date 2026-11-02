@@ -4,7 +4,7 @@ Tags: smooth scroll, scrolling, lenis, momentum scrolling, elementor
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 GitHub Plugin URI: https://github.com/artkrsk/smooth-scrolling-for-elementor/
@@ -48,7 +48,7 @@ A small inline loader sets the page's scroll state synchronously and fetches the
 
 = Does it work with GSAP and ScrollTrigger? =
 
-Yes, automatically. If `window.gsap` is present, the engine drives Lenis off GSAP's ticker (added with priority, so it runs ahead of GSAP's own tweens) instead of its own animation-frame loop, and calls `gsap.ticker.lagSmoothing(0)` once — the standard recipe for pairing GSAP with a smooth-scroll library. That call changes a global GSAP setting and is not reverted if smooth scrolling is later disabled.
+Yes, automatically. If `window.gsap` is present, the engine drives Lenis off GSAP's ticker (added with priority, so it runs ahead of GSAP's own tweens) instead of its own animation-frame loop. GSAP may load after the engine: the engine switches to the ticker on the first frame it appears. Scrolling itself follows the browser's frame clock, so no global GSAP setting is changed and GSAP's lag smoothing stays at its default.
 
 = What happens when I click a link like /#pricing on a page that isn't the homepage? =
 
@@ -76,6 +76,10 @@ Not certified yet with 1.0.0. The engine is designed to persist across such tran
 2. Duration, easing, and the disable-on-touch switch.
 
 == Changelog ==
+
+= 1.0.6 – November 2, 2026 =
+* fixed: scrolling is now smoother and more even on pages that load GSAP, with no more occasional uneven steps.
+* fixed: the plugin no longer changes how GSAP animations catch up after a slow frame on the rest of your page.
 
 = 1.0.5 – October 21, 2026 =
 * fixed: scrolling over an embed that uses the mouse wheel itself, such as a Google Map zooming with Cmd/Ctrl + scroll or a 3D viewer, no longer scrolls the page underneath.
