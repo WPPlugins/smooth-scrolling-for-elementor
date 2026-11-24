@@ -2,9 +2,9 @@
 Contributors: artemsemkin
 Tags: smooth scroll, scrolling, lenis, momentum scrolling, elementor
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 GitHub Plugin URI: https://github.com/artkrsk/smooth-scrolling-for-elementor/
@@ -18,6 +18,10 @@ Smooth Scrolling adds Lenis-powered momentum scrolling to your Elementor site: t
 It works the moment you activate it — there's nothing to switch on. Tune the duration and easing to taste, and the rest of the site keeps working as before — Elementor Sticky, dynamic content, everything.
 
 Scrolling is powered by Lenis (MIT) by darkroom.engineering, compiled into the plugin's own bundle.
+
+= ✅ Used in Velum and Trigger themes =
+
+Velum, my portfolio theme for architects and studios, scrolls with this plugin. Trigger, my AJAX portfolio theme, installs it during setup and scrolls with it too. [Velum's page](https://artemsemkin.com/themes/velum/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=smooth-scrolling-for-elementor) and [Trigger's page](https://artemsemkin.com/themes/trigger/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=smooth-scrolling-for-elementor) have live demos to try it.
 
 = What it does =
 
@@ -68,7 +72,9 @@ Deactivate the plugin, or for conditional control use the `arts_smooth_scrolling
 
 = Does it work with AJAX page-transition plugins (Barba.js-based themes, etc.)? =
 
-Not certified yet with 1.0.0. The engine is designed to persist across such transitions rather than re-initialize on every page swap, but this hasn't been tested against specific transitions plugins. If you run into issues, please report them.
+The engine stays alive across a page swap: it lives on the window, and a theme that re-runs its scripts after a transition doesn't start a second copy. What the plugin doesn't do is know about your transition library. It won't pause scrolling while a transition plays, return to the top when the new page lands, or re-measure the page afterwards. Those belong to the theme, and the plugin gives it the controls: `window.artsSmoothScrolling.get()?.lenis` exposes `stop()`, `start()`, `scrollTo()` and `resize()`.
+
+With Barba.js or any other transition library, a theme or a snippet has to do it. The [developer reference](https://github.com/artkrsk/smooth-scrolling-for-elementor/blob/main/docs/developers.md) lists the exact calls and the pitfalls, such as the Lenis instance being replaced during a visit. I haven't tested the plugin against specific third-party transition libraries, so if one misbehaves, please report it.
 
 == Screenshots ==
 
@@ -76,6 +82,10 @@ Not certified yet with 1.0.0. The engine is designed to persist across such tran
 2. Duration, easing, and the disable-on-touch switch.
 
 == Changelog ==
+
+= 1.0.8 – November 21, 2026 =
+* improved: confirmed compatibility with WordPress 7.2.
+* fixed: anchor links whose target contains a stray percent sign, such as #100%, now scroll smoothly instead of jumping.
 
 = 1.0.7 – November 16, 2026 =
 * added: smooth scrolling now turns off for visitors whose system asks for reduced motion, and follows that setting when it changes, without a reload. Developers can switch this off with the arts/reduced_motion/enabled filter.
