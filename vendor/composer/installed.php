@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/smooth-scrolling',
-        'pretty_version' => '1.0.8',
-        'version' => '1.0.8.0',
+        'pretty_version' => '1.0.9',
+        'version' => '1.0.9.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -20,8 +20,8 @@
             'dev_requirement' => true,
         ),
         'arts/smooth-scrolling' => array(
-            'pretty_version' => '1.0.8',
-            'version' => '1.0.8.0',
+            'pretty_version' => '1.0.9',
+            'version' => '1.0.9.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
@@ -128,9 +128,9 @@
             'dev_requirement' => true,
         ),
         'phpstan/phpstan' => array(
-            'pretty_version' => '2.3.5',
-            'version' => '2.3.5.0',
-            'reference' => '645a1bd6bead15fc1b8474137467961d0fa30a79',
+            'pretty_version' => '2.3.7',
+            'version' => '2.3.7.0',
+            'reference' => '90c91c2498849ab8cc4e873864bbf1cb2bf6ea12',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpstan/phpstan',
             'aliases' => array(),
