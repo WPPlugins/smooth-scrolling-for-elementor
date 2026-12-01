@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/smooth-scrolling',
-        'pretty_version' => '1.0.9',
-        'version' => '1.0.9.0',
+        'pretty_version' => '1.0.10',
+        'version' => '1.0.10.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -11,17 +11,17 @@
     ),
     'versions' => array(
         'arts/elementor-stubs' => array(
-            'pretty_version' => 'v4.3.5',
-            'version' => '4.3.5.0',
-            'reference' => '91dd4da92ab9631314b5b5409cdffdbcd6c62e9e',
+            'pretty_version' => 'v4.4.2',
+            'version' => '4.4.2.0',
+            'reference' => '7b1889bd7075e02839f2eb025c610e062699547d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../arts/elementor-stubs',
             'aliases' => array(),
             'dev_requirement' => true,
         ),
         'arts/smooth-scrolling' => array(
-            'pretty_version' => '1.0.9',
-            'version' => '1.0.9.0',
+            'pretty_version' => '1.0.10',
+            'version' => '1.0.10.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
